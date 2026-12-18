@@ -346,8 +346,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/free-astro/siril.git",
-                    "tag": "1.4.5",
-                    "commit": "93542673a7fe66c1eae5aabc0e1a8fd77838aada"
+                    "tag": "1.4.6",
+                    "commit": "764ad6ef68ec52627ab503a8529f130d452ddd21"
                 }
             ]
         }
